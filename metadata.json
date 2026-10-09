@@ -1,0 +1,8 @@
+{
+  "name": "Remix Johar Atta Angeethi Restaurant",
+  "description": "Authentic Pakistani dining experience featuring signature Angeethi charcoal BBQ, fragrant Kabuli \u0026 Beef Pulao, Shinwari mutton \u0026 chicken karahi, and royal family feast platters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
